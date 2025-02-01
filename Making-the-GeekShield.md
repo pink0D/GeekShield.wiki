@@ -11,7 +11,7 @@
 7. Battery connector *(not shown in the picture)*
 8. Power Functions extension cable
 9. Superglue
-10. 3x6 mm clickable button
+10. 3x6 mm clickable button (tact switch)
 11. Pin headers: 2x female 8-pin + 4x female 7-pin + 3x male 5-pin (black, yellow and red to distinguish servo pins) + 1x angled female 3-pin *(not shown in the picture)*
 12. Resistors: 1x 2.2kOhm + 1x 7.5kOhm *(see the remark below)*
 
@@ -33,7 +33,7 @@ Write down the values measured with a multimeter so you can calculate the voltag
 
 [![IMG-9935.jpg](https://i.postimg.cc/fVXHMrfZ/IMG-9935.jpg)](https://postimg.cc/fVXHMrfZ)
 
-**Pay attention that the GeekShield logo is located on the bottom side of the PCB**
+Pay attention that the GeekShield logo is located on the bottom side of the PCB
 
 ### Step 3: Fix the Power Function connectors
 
@@ -53,3 +53,17 @@ Write down the values measured with a multimeter so you can calculate the voltag
 - it's easier to solder the inner wires (C1/C2) first, then the outer wires (GND,V+)
 - if the stripped outer wires are too close to the inner ones, move them a little bit away with tweezers before soldering
 - **make sure there are no short circuits between the wires**
+
+### Step 4: Solder the tact switch
+
+[![IMG-9941.jpg](https://i.postimg.cc/rK4G4t0N/IMG-9941.jpg)](https://postimg.cc/rK4G4t0N)
+
+The button is placed between the PF connectors
+
+### Step 5: Connect the battery
+
+[![IMG-9942.jpg](https://i.postimg.cc/68Nrf5CJ/IMG-9942.jpg)](https://postimg.cc/68Nrf5CJ)
+[![IMG-9943.jpg](https://i.postimg.cc/zHghT9BG/IMG-9943.jpg)](https://postimg.cc/zHghT9BG)
+
+1. Solder the battery connector that fits the type of the battery you are going to use
+2. If you place the battery directly near the shield, put some kind of adhesive protection on the PCB so the soldered pins don't damage the battery
