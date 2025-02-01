@@ -67,3 +67,10 @@ The button is placed between the PF connectors
 
 1. Solder the battery connector that fits the type of the battery you are going to use
 2. If you place the battery directly near the shield, put some kind of adhesive protection on the PCB so the soldered pins don't damage the battery
+
+### Step 6: Final components assembly
+
+While the ESP32-CAM usually comes with pre-soldered pins, you still need to solder pins to the Pololu components (the power button and the motor driver).
+When all the components are ready, connect them to the PCB.
+
+## Now the GeekShield is ready to download the sketch from Arduino IDE!
