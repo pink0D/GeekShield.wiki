@@ -33,6 +33,8 @@ Write down the values measured with a multimeter so you can calculate the voltag
 
 [![IMG-9935.jpg](https://i.postimg.cc/fVXHMrfZ/IMG-9935.jpg)](https://postimg.cc/fVXHMrfZ)
 
+**Pay attention that the GeekShield logo is located on the bottom side of the PCB**
+
 ### Step 3: Fix the Power Function connectors
 
 [![IMG-9936.jpg](https://i.postimg.cc/ZCW7MR9W/IMG-9936.jpg)](https://postimg.cc/ZCW7MR9W)
@@ -40,3 +42,14 @@ Write down the values measured with a multimeter so you can calculate the voltag
 [![IMG-9939.jpg](https://i.postimg.cc/HcL48ZXr/IMG-9939.jpg)](https://postimg.cc/HcL48ZXr)
 [![IMG-9940.jpg](https://i.postimg.cc/BLw5TTBM/IMG-9940.jpg)](https://postimg.cc/BLw5TTBM)
 
+1. First, cut the PF extension cable so you get 2x PF connectors with short wires. The total length of the plug and the wire should be around 4cm
+2. Then, strip the wires and tin them (0.5cm stripping length will be enough)
+3. Glue the plastic connectors directly onto the PCB:
+- put the glue on square stencils which show the places for PF connectors
+- put 2x PF connectors in place
+- fix them with binder clips so they don't move while the glue is drying
+4. Wait some time until the glue gaines enough strength (around 10-15 minutes, depends on kind of used glue)
+5. Solder the wires from PF connectors to the pads on the back side of the PCB
+- it's easier to solder the inner wires (C1/C2) first, then the outer wires (GND,V+)
+- if the stripped outer wires are too close to the inner ones, move them a little bit away with tweezers before soldering
+- **make sure there are no short circuits between the wires**
