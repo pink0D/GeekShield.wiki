@@ -7,9 +7,10 @@ Add [ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/installi
 3. Append the following URLs (separeted by commas ,) to **Additional board manager URLs**
 - https://espressif.github.io/arduino-esp32/package_esp32_index.json
 - https://raw.githubusercontent.com/ricardoquesada/esp32-arduino-lib-builder/master/bluepad32_files/package_esp32_bluepad32_index.json
-4. Save changes by clicking *OK*
+4. Check your workspace directory location - this will be needed for library installation later 
+5. Save changes by clicking *OK*
 
-![image](https://github.com/user-attachments/assets/f733ccb5-c694-4a9e-8e65-bcb85983ce52)
+![image](https://github.com/user-attachments/assets/5702069b-9d3d-437f-8aee-06ee26feb425)
 
 Next, install ESP32 and Bluepad32 boards using the Board Manager:
 
@@ -32,7 +33,11 @@ The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) library can be ins
 
 The **GeekShield** library needs to be copied to your workspace manually:
 
-1. 
+1. Go to your workspace location (you can review it in *File->Preferences...*) and find *libraries* directory
+2. Unzip the [latest release](https://github.com/pink0D/GeekShield/releases) of GeekShield library to *workspace/libraries* directory
+3. Restart the **Arduino IDE**
 
+![image](https://github.com/user-attachments/assets/7529b17c-482f-48f5-a69e-fdced2d366eb)
+![image](https://github.com/user-attachments/assets/23dd356f-4578-444c-92bb-1841dff5a7d1)
 
 # Test sketch compilation
