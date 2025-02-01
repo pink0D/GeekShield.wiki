@@ -75,4 +75,4 @@ When all the components are ready, connect them to the PCB.
 
 [![Geek-Shield](https://i.postimg.cc/064rZchM/Geek-Shield.jpg)](https://postimg.cc/064rZchM)
 
-**Now the GeekShield is ready to download the sketch from Arduino IDE!**
+**Now the GeekShield is ready to download the sketch from Arduino IDE**
