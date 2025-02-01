@@ -12,10 +12,18 @@
 8. Power Functions extension cable
 9. 3x6 mm clickable button
 10. Pin headers: 2x female 8-pin + 4x female 7-pin + 3x male 5-pin (black, yellow and red to distinguish servo pins) + 1x angled female 3-pin *(not shown in the picture)*
-11. Resistors: 1x 2.2kOhm + 1x 4.7kOhm *(see the remark below)*
+11. Resistors: 1x 2.2kOhm + 1x 7.5kOhm *(see the remark below)*
 
 The resistors are going to be used in the voltage divider so the ESP32 can measure the battery voltage. The absoulte maximum voltage on any of ESP32's pins is 3.3V, but its ADC has maximum accuracy even in a more narrow range between 0.6 and 2.6V. So here are some guidelines for choosing R1 and R2 values:
 - 5 kOhm < R1 + R2 < 10 kOhm (not too much current should flow through the voltage divider, but total impendance over 10K results in poor ADC accuracy)
 - 0.6V < max(fully charged battery voltage) * R1 / (R1+R2) < 2.6V (note that 2S battery is 8.4V when fully charged, which is higher than normal 7.4V)
 
 Recommended values: R1 = 2.2kOhm and R2 = 7.5kOhm
+It is also recommended to measure actual values of the resistors using a multimeter before soldering.
+
+# Assembly procedure
+
+### Step 1 Measure actual values of resistors
+[![IMG-9934.jpg](https://i.postimg.cc/grJNxJHg/IMG-9934.jpg)](https://postimg.cc/grJNxJHg)
+
+Write down the values measured with a multimeter so you can calculate the voltage divider factor to be used in sketch config later.
