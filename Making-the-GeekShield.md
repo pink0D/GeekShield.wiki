@@ -10,9 +10,10 @@
 6. 2S LiPo battery with high discharge rating
 7. Battery connector *(not shown in the picture)*
 8. Power Functions extension cable
-9. 3x6 mm clickable button
-10. Pin headers: 2x female 8-pin + 4x female 7-pin + 3x male 5-pin (black, yellow and red to distinguish servo pins) + 1x angled female 3-pin *(not shown in the picture)*
-11. Resistors: 1x 2.2kOhm + 1x 7.5kOhm *(see the remark below)*
+9. Superglue
+10. 3x6 mm clickable button
+11. Pin headers: 2x female 8-pin + 4x female 7-pin + 3x male 5-pin (black, yellow and red to distinguish servo pins) + 1x angled female 3-pin *(not shown in the picture)*
+12. Resistors: 1x 2.2kOhm + 1x 7.5kOhm *(see the remark below)*
 
 The resistors are going to be used in the voltage divider so the ESP32 can measure the battery voltage. The absoulte maximum voltage on any of ESP32's pins is 3.3V, but its ADC has maximum accuracy even in a more narrow range between 0.6 and 2.6V. So here are some guidelines for choosing R1 and R2 values:
 - 5 kOhm < R1 + R2 < 10 kOhm (not too much current should flow through the voltage divider, but total impendance over 10K results in poor ADC accuracy)
@@ -23,7 +24,19 @@ It is also recommended to measure actual values of the resistors using a multime
 
 # Assembly procedure
 
-### Step 1 Measure actual values of resistors
+### Step 1: Measure actual values of resistors
 [![IMG-9934.jpg](https://i.postimg.cc/grJNxJHg/IMG-9934.jpg)](https://postimg.cc/grJNxJHg)
 
 Write down the values measured with a multimeter so you can calculate the voltage divider factor to be used in sketch config later.
+
+### Step 2: Solder pin headers and resistors
+
+[![IMG-9935.jpg](https://i.postimg.cc/fVXHMrfZ/IMG-9935.jpg)](https://postimg.cc/fVXHMrfZ)
+
+### Step 3: Fix the Power Function connectors
+
+[![IMG-9936.jpg](https://i.postimg.cc/ZCW7MR9W/IMG-9936.jpg)](https://postimg.cc/ZCW7MR9W)
+[![IMG-9938.jpg](https://i.postimg.cc/GTHQV7mW/IMG-9938.jpg)](https://postimg.cc/GTHQV7mW)
+[![IMG-9939.jpg](https://i.postimg.cc/HcL48ZXr/IMG-9939.jpg)](https://postimg.cc/HcL48ZXr)
+[![IMG-9940.jpg](https://i.postimg.cc/BLw5TTBM/IMG-9940.jpg)](https://postimg.cc/BLw5TTBM)
+
