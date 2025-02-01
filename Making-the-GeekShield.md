@@ -73,4 +73,6 @@ The button is placed between the PF connectors
 While the ESP32-CAM usually comes with pre-soldered pins, you still need to solder pins to the Pololu components (the power button and the motor driver).
 When all the components are ready, connect them to the PCB.
 
-## Now the GeekShield is ready to download the sketch from Arduino IDE!
+[![Geek-Shield](https://i.postimg.cc/064rZchM/Geek-Shield.jpg)](https://postimg.cc/064rZchM)
+
+### Now the GeekShield is ready to download the sketch from Arduino IDE!
