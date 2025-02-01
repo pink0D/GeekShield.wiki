@@ -50,6 +50,7 @@ Once you've installed boards and libraries, you can compile a test sketch to che
 
 **A successful compilation means that now Arduino IDE is ready to upload the sketch to you board**
 
+![image](https://github.com/user-attachments/assets/4e100c4b-59de-4348-8201-3af8bfcf5454)
 ![image](https://github.com/user-attachments/assets/875e1d91-6703-4795-bdb7-b97f27785158)
 ![image](https://github.com/user-attachments/assets/38fb8011-2643-4a6e-a25e-3db9fd97328b)
 
