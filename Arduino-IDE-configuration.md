@@ -45,6 +45,11 @@ The **GeekShield** library needs to be copied to your workspace manually:
 Once you've installed boards and libraries, you can compile a test sketch to check that your Arduino IDE setup is correct.
 
 1. Open **TestBluepad32** example by navigating *File->Examples->GeekShield->** *(you might need to scroll down the examples menu since the list is usually very long)*
-2. Select **ESP32 Dev Module** from *Tools->Board->***esp32_bluepad32*** menu
+2. Select **ESP32 Dev Module** from *Tools->Board->* **esp32_bluepad32**  menu
+3. Press **Ctrl-R** or select *Verify/Compile* from *Sketch* menu
+
+**A successful compilation means that now Arduino IDE is ready to upload the sketch to you board**
 
 ![image](https://github.com/user-attachments/assets/875e1d91-6703-4795-bdb7-b97f27785158)
+![image](https://github.com/user-attachments/assets/38fb8011-2643-4a6e-a25e-3db9fd97328b)
+
