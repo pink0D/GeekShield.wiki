@@ -48,7 +48,7 @@ Once you've installed boards and libraries, you can compile a test sketch to che
 2. Select **ESP32 Dev Module** from *Tools->Board->* **esp32_bluepad32**  menu
 3. Press **Ctrl-R** or select *Verify/Compile* from *Sketch* menu
 
-**A successful compilation means that now Arduino IDE is ready to upload the sketch to you board**
+**A successful compilation means that now Arduino IDE is ready to upload the sketch to your board**
 
 ![image](https://github.com/user-attachments/assets/4e100c4b-59de-4348-8201-3af8bfcf5454)
 
