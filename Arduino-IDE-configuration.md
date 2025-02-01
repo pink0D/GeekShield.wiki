@@ -23,6 +23,8 @@ Next, install ESP32 and Bluepad32 boards using the Board Manager:
 
 # Install libraries
 
+## ESP32Servo
+
 The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) library can be installed using Library Manager:
 
 1. Navigate to Library Manager in the left sidebar
@@ -30,6 +32,8 @@ The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) library can be ins
 3. Install **ESP32Servo** library
 
 ![image](https://github.com/user-attachments/assets/aa6dc308-e1a6-4532-9c4a-696cb389a7f1)
+
+## GeekShield
 
 The **GeekShield** library needs to be copied to your workspace manually:
 
