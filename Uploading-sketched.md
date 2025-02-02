@@ -24,7 +24,7 @@ This step might not be required. If you plug the adapter to the USB port on your
 
 ### Connecting USB-Serial adapter to the GeekShield
 
-The GeekShield has a 3-pin connector which is attached to the ESP32's UART0 interface. The USB-Serial adapter should be connected to these pins located under the ESP32-CAM board and marked as RT/TX/GND. **Please note that while the USB-Serial adapter has the ability to power the ESP32 (either with 3.3V or 5V) during upload, no power pins from the adapter should be connected to the GeekShield since it is powered by battery**
+The GeekShield has a 3-pin connector which is attached to the ESP32's UART0 interface. The USB-Serial adapter should be connected to these pins located under the ESP32-CAM board and marked as RT/TX/GND. Please note that while the USB-Serial adapter has the ability to power the ESP32 (either with 3.3V or 5V) during upload, **no power pins from the adapter should be connected to the GeekShield since it is powered by battery**
 
 The pins between the adapter and the GeekShield should be connected as follows:
 - Adapter TX -> GeekShield RX
