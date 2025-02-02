@@ -60,7 +60,7 @@ To upload the sketch, the ESP32 needs to start in bootloader mode. This is usual
 
 ![image](https://github.com/user-attachments/assets/f6d1bd84-82d8-46a3-a719-b4207fac6e7a)
 
-### Serial monitor
+### Serial Monitor
 
 You can leave the USB-Serial adapter connected to the GeekShield. Switch to **Serial Monitor** in Arduino IDE to watch the output made by ESP32 while running your sketches.
 
