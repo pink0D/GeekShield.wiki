@@ -35,8 +35,9 @@ The pins between the adapter and the GeekShield should be connected as follows:
 
 Before uploading, check the board setup in *Tools* menu of Arduino IDE:
 - **Board**: esp32_bluepad32->ESP32 Dev Module
-- **Port**: select port number to which your board is connected to
+- **Port**: the port number which your board is connected to
 - **PSRAM**: disabled
+- leave default values for other parameters
 
 ### The upload procedure
 
