@@ -8,13 +8,13 @@ There are two main options for uploading sketches to ESP32-CAM board
 
 ## Option 1. ESP32-CAM-MB adapter
 
-[![IMG-9989.jpg](https://i.postimg.cc/2SrCbFn3/IMG-9989.jpg)](https://postimg.cc/0bWThSWq)
+[![IMG-9989.jpg](https://i.postimg.cc/0bWThSWq/IMG-9989.jpg)](https://postimg.cc/0bWThSWq)
 
 Simply attach ESP32-CAM board to the ESP32-CAM-MB adapter and select *Sketch->Upload* in Arduino IDE
 
 ## Option 2. USB-Serial adapter
 
-[![IMG-9992.jpg](https://i.postimg.cc/bvxqp1pH/IMG-9992.jpg)](https://postimg.cc/Y4C5xG4h)
+[![IMG-9992.jpg](https://i.postimg.cc/Y4C5xG4h/IMG-9992.jpg)](https://postimg.cc/Y4C5xG4h)
 
 ### Installing drivers
 
