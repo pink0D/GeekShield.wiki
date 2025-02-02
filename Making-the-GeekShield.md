@@ -20,6 +20,7 @@ The resistors are going to be used in the voltage divider so the ESP32 can measu
 - 0.6V < max(fully charged battery voltage) * R1 / (R1+R2) < 2.6V (note that 2S battery is 8.4V when fully charged, which is higher than normal 7.4V)
 
 Recommended values: R1 = 2.2kOhm and R2 = 7.5kOhm
+
 It is also recommended to measure actual values of the resistors using a multimeter before soldering.
 
 # Assembly procedure
