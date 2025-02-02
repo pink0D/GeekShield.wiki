@@ -72,7 +72,7 @@ The button is placed between the PF connectors
 ### Step 6: Final components assembly
 
 While the ESP32-CAM usually comes with pre-soldered pins, you still need to solder pins to the Pololu components (the power button and the motor driver).
-When all the components are ready, connect them to the PCB.
+When all the components are ready, connect them to the PCB. In order to ensure the correct orientation of components, there are some stencils on the PCB (button location for power switch and GND pin location for motor driver).
 
 [![Geek-Shield](https://i.postimg.cc/064rZchM/Geek-Shield.jpg)](https://postimg.cc/064rZchM)
 
