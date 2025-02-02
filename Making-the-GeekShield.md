@@ -1,6 +1,6 @@
 # Bill of Materials
 
-[![Geek-Shield-BOM.png](https://i.postimg.cc/5YWdnMPY/IMG-9981.jpg)](https://postimg.cc/5YWdnMPY)
+[![IMG-9981.jpg](https://i.postimg.cc/QtH8N81b/IMG-9981.jpg)](https://postimg.cc/5YWdnMPY)
 
 1. The PCB (files for PCB production are located in [extras](https://github.com/pink0D/GeekShield/tree/main/extras) directory of the GeekShield repo)
 2. ESP32-CAM board
