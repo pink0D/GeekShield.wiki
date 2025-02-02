@@ -18,7 +18,7 @@ Example calculation:
 
 # (Optional) Advanced calibration
 
-The ESP32's ADC is factory calibrated, so normally you do not need to do the procedure described below. 
+The ESP32's ADC is factory calibrated, so **normally you do not need to do the procedure described below**, and battery discharge protection will still function on your GeekShield.
 
 However in some cases additional processing of ADC values is required. Though this calibration method does not make the measurements much more accurate (especially when not using a certified multimeter), it can be used to estimate the ADC accuracy of your ESP32.
 
