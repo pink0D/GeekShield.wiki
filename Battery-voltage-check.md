@@ -35,7 +35,7 @@ These values can be used as an alternative way to calibrate ESP32's ADC readings
 - **adcV2_true** =  the voltage value shown by multimeter for 2xAAA batteries
 - **adcV2_reading** = the voltage read by ESP32 for 2xAAA batteries
 
-**Battery holders expose bare leads which are easily short cut**
+**WARNING: Battery holders expose bare leads which are easily short cut**
 
 [![IMG-9945.jpg](https://i.postimg.cc/ZWZNyshJ/IMG-9945.jpg)](https://postimg.cc/ZWZNyshJ) [![IMG-9946.jpg](https://i.postimg.cc/TLZL2C9M/IMG-9946.jpg)](https://postimg.cc/TLZL2C9M)
 
