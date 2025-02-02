@@ -39,7 +39,7 @@ To upload the sketch, the ESP32 needs to start in bootloader mode. This is usual
 2. **Power off the GeekShield** (click the Pololu pushbutton for powering on/off)
 3. Press **Ctrl+U** or select select *Upload* from the *Sketch* menu in Arduino IDE
 4. Wait while the sketch is being compiled and watch the output window in Arduino IDE 
-5. When Arduino IDE is starting the upload, you will see "Connecting...." line in the output windows, at this moment you need to **quickly** press the buttons on the GeekShield:
+5. When Arduino IDE is starting the upload, you will see **"Connecting...."** line in the output windows, at this moment you need to **quickly** press the buttons on the GeekShield:
 - **Press and hold** the clickable button between the PF ports
 - **Click and release** the Pololu pushbutton to **power on the GeekShield**
 6. If you were quick enough to press the buttons, the ESP32 will start in bootloader mode and the Arduino IDE will begin flashing. **You can release the buttons now**
