@@ -44,7 +44,7 @@ The **GeekShield** library needs to be copied to your workspace manually:
 ![image](https://github.com/user-attachments/assets/7529b17c-482f-48f5-a69e-fdced2d366eb)
 ![image](https://github.com/user-attachments/assets/23dd356f-4578-444c-92bb-1841dff5a7d1)
 
-# Test sketch compilation
+# Compile test sketch 
 
 Once you've installed boards and libraries, you can compile a test sketch to check that your Arduino IDE setup is correct.
 
