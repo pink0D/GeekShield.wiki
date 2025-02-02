@@ -18,7 +18,9 @@ Example calculation:
 
 # (Optional) Advanced calibration
 
-While the ESP32's ADC is factory calibrated, in some cases additional processing is required. Though this calibration method does not make the measurements much more accurate (especially when not using a certified multimeter), it can be used to estimate the ADC accuracy of your ESP32.
+The ESP32's ADC is factory calibrated, so normally you do not need to do the procedure described below. 
+
+However in some cases additional processing of ADC values is required. Though this calibration method does not make the measurements much more accurate (especially when not using a certified multimeter), it can be used to estimate the ADC accuracy of your ESP32.
 
 1. Use a breadboard to build a circuit as shown in schematic below
 TODO: add wiring diagram
