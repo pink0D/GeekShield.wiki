@@ -31,6 +31,13 @@ The pins between the adapter and the GeekShield should be connected as follows:
 - Adapter RX -> GeekShield TX
 - Adapter GND -> GeekShield GND
 
+### Board setup
+
+Before uploading, check the board setup in *Tools* menu of Arduino IDE:
+- **Board**: esp32_bluepad32->ESP32 Dev Module
+- **Port**: select port number to which your board is connected to
+- **PSRAM**: disabled
+
 ### The upload procedure
 
 To upload the sketch, the ESP32 needs to start in bootloader mode. This is usually done by connecting its **GPIO0** pin to **GND**. To do this, the GeekShield boards has a tiny clickable button located between the PF ports. 
