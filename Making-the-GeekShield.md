@@ -18,7 +18,7 @@
 The resistors are going to be used in the voltage divider so the ESP32 can measure the battery voltage. The absolute maximum voltage on any of ESP32's pins is 3.3V, but its ADC has maximum accuracy even in a more narrow range of values between 0.6V and 2.6V. So here are some guidelines for choosing R1 and R2 values:
 - 5 kOhm < R1 + R2 < 10 kOhm (the less current flows through the voltage divider, the better, but total impendance over 10K results in poor ADC accuracy)
 - (maximum fully charged battery voltage) * R1 / (R1+R2) **< 2.6V** (note that 2S battery is 8.4V when fully charged, which is higher than normal 7.4V)
-- **1.8 <** (minimum discharged battery voltage) * R1 / (R1+R2) (this limitation can be ignored, however, if the ESP32 is powered on with a discharged battery, the value below 1.8 can be treated as logical LOW on GPIO0 and the ESP32 will start in bootloader mode, which does not have auto power off functionality so the battery might get permamently damaged)
+-  (minimum discharged battery voltage) * R1 / (R1+R2) **> 1.8** (this limitation can be ignored, however, if the ESP32 is powered on with a discharged battery, the value below 1.8 can be treated as logical LOW on GPIO0 and the ESP32 will start in bootloader mode, which does not have auto power off functionality so the battery might get permamently damaged)
 
 Recommended values: R1 = 2.2kOhm and R2 = 7.5kOhm
 
