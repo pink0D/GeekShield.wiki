@@ -21,3 +21,14 @@ Simply attach ESP32-CAM board to the ESP32-CAM-MB adapter and select *Sketch->Up
 This step might not be required. If you plug the adapter to the USB port on your computer and see a new COM-port appear in *Tools->Port* menu in Arduino IDE, then the drivers are already installed. If the COM-port is not listed in Arduino IDE, or you experience other problems while uploading sketches, then th driver installation is required. Specific drivers depend on the type of the adapter you are using. Some common types include:
 1. **CH340** based adapters: [driver download link](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them)
 2. **CP210x** based adapters: [driver download link](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads) and [instructions](https://learn.sparkfun.com/tutorials/cp2102-usb-to-serial-converter-hook-up-guide/all#driver-installation)
+
+### Connecting USB-Serial adapter to the GeekShield
+
+The GeekShield has a 3-pin connector which is attached to the ESP32's UART0 interface. The USB-Serial adapter should be connected to these pins located under the ESP32-CAM board and marked as RT/TX/GND. **Please note that while the USB-Serial adapter has the ability to power the ESP32 (either with 3.3V or 5V) during upload, no power pins from the adapter should be connected to the GeekShield since it is powered by battery**
+
+The pins between the adapter and the GeekShield should be connected as follows:
+- Adapter TX -> GeekShield RX
+- Adapter RX -> GeekShield TX
+- Adapter GND -> GeekShield GND
+
+### The upload procedure
