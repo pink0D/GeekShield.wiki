@@ -16,4 +16,22 @@ Example calculation:
 
 [![IMG-9984.jpg](https://i.postimg.cc/HW8YfLpW/IMG-9984.jpg)](https://postimg.cc/dDvcCwkg)
 
+# (Optional) Advanced calibration
+
+While the ESP32's ADC is factory calibrated, in some cases additional processing is required. Though this calibration method does not make the measurements much more accurate (especially when not using a certified multimeter), it can be used to estimate the ADC accuracy of your ESP32.
+
+1. Use a breadboard to build a circuit as shown in schematic below
+TODO: add wiring diagram
+2. Connect your ESP32 to computer with USB-Serial adapter and upload **TestVoltage** example 
+3. Use 1xAAA and 2xAAA battery holders with **NiMh** batteries as reference voltage sources and compare the values read by ESP32 and by multimeter
+
+These values can be used as an alternative way to calibrate ESP32's ADC readings. To enable this, set the following configuration parameters in **GeekShieldConfig**:
+- **adcAdditionalCalibration** = true
+- **adcV1_true** = the voltage value shown by multimeter for 1xAAA battery
+- **adcV1_reading** = the voltage read by ESP32 for 1xAAA battery
+- **adcV1_true** =  the voltage value shown by multimeter for 2xAAA batteries
+- **adcV1_reading** = the voltage read by ESP32 for 2xAAA batteries
+
+[![IMG-9945.jpg](https://i.postimg.cc/ZWZNyshJ/IMG-9945.jpg)](https://postimg.cc/ZWZNyshJ) [![IMG-9946.jpg](https://i.postimg.cc/TLZL2C9M/IMG-9946.jpg)](https://postimg.cc/TLZL2C9M)
+
 
