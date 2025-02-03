@@ -29,7 +29,7 @@ It is also recommended to measure actual values of the resistors using a multime
 ### Step 1: Measure actual values of resistors
 [![IMG-9934.jpg](https://i.postimg.cc/grJNxJHg/IMG-9934.jpg)](https://postimg.cc/grJNxJHg)
 
-Write down the values measured with a multimeter so you can calculate the voltage divider factor to be used in sketch config later.
+Write down the values measured with a multimeter so you can calculate the voltage divider ratio to be used in sketch config later.
 
 ### Step 2: Solder pin headers and resistors
 
