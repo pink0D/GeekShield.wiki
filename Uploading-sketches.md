@@ -2,7 +2,7 @@
 
 There are two main options for uploading sketches to ESP32-CAM board
 
-1. **Using ESP32-CAM-MB adapter**. This adapter is usually bundled with ESP32-CAM board orders, so you will not need any additional equipment. However, this option is slower because every time you need to update the sketch for debugging your GeekShield profile, you detach the ESP32-CAM board from the GeekShield first, then attach it to ESP32-CAM-MB, upload the sketch from Arduino IDE, and finally reattach it back to the GeekShield. An advantage of this option is that the upload process is very straightforward: you just need to select *Sketch->Upload* in Arduino IDE menu.
+1. **Using ESP32-CAM-MB adapter**. This adapter is usually bundled with ESP32-CAM board orders, so you will not need any additional equipment. However, this option is slower because every time you need to update the sketch for debugging your GeekShield profile, you detach the ESP32-CAM board from the GeekShield first, then attach it to ESP32-CAM-MB, upload the sketch from Arduino IDE, and finally reattach it back to the GeekShield. The only advantage of this option is that the upload process is very straightforward: you just need to select *Sketch->Upload* in Arduino IDE menu.
 
 2. **(RECOMMENDED)** **Using USB-Serial adapter**. This option is more tricky than previous, and it will also require a USB-to-Serial adapter. This adapter can be connected directly to the GeekShield and the ESP32-CAM does not need to be detached from the GeekShield during uploads, so they will take less time. But the main advantage is the ability to use Serial Monitor in Arduino IDE while the GeekShield is powered on. **This greatly helps to debug the board.**
 
@@ -41,7 +41,7 @@ Before uploading, check the board setup in *Tools* menu of Arduino IDE:
 
 ### The upload procedure
 
-To upload the sketch, the ESP32 needs to start in bootloader mode. This is usually done by connecting its **GPIO0** pin to **GND**. To do this, the GeekShield boards has a tiny clickable button located between the PF ports. 
+To upload the sketch, the ESP32 needs to start in bootloader mode. This is usually done by connecting its **GPIO0** pin to **GND**. To do this, the GeekShield board has a tiny clickable button located between the PF ports. 
 
 1. Make sure the battery is connected to the GeekShield
 2. **Power off the GeekShield** (click the Pololu pushbutton for powering on/off)
