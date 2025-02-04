@@ -4,7 +4,7 @@ Add [ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/installi
 
 1. Start **Arduino IDE**
 2. Open *File->Preferences...*
-3. Append the following URLs (separeted by commas ,) to **Additional board manager URLs**
+3. Append the following URLs (separated by commas ,) to **Additional board manager URLs**
 - https://espressif.github.io/arduino-esp32/package_esp32_index.json
 - https://raw.githubusercontent.com/ricardoquesada/esp32-arduino-lib-builder/master/bluepad32_files/package_esp32_bluepad32_index.json
 4. Check your workspace directory location - this will be needed for library installation later 
