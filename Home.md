@@ -8,5 +8,5 @@ The recommened way of getting a working GeekShield:
 4. [Battery voltage check](https://github.com/pink0D/GeekShield/wiki/Battery-voltage-check)
 5. Review the [example](https://github.com/pink0D/GeekShield/blob/main/examples/GeekShieldDIY/GeekShieldDIY/GeekShieldDIY.ino)
 - [TestBluepad32](https://github.com/pink0D/GeekShield/blob/main/examples/GeekShieldDIY/TestBluepad32/TestBluepad32.ino) helps understand how to connect a gamepad
-- [Profiles](https://github.com/pink0D/GeekShield/tree/main/examples/Profiles) contains some common scenarios for using GeekShield
+- [Profiles](https://github.com/pink0D/GeekShield/tree/main/examples/Profiles) contain some common scenarios for using GeekShield
 6. Make your own sketches
