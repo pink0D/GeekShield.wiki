@@ -34,13 +34,14 @@ The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoP
 
 ![image](https://github.com/user-attachments/assets/aa6dc308-e1a6-4532-9c4a-696cb389a7f1)
 
-## GeekShield
+## GeekShield and M5Bluepad
 
-The **GeekShield** library needs to be copied to your workspace manually:
+The **GeekShield** and **M5Bluepad** libraries  need to be copied to your workspace manually:
 
 1. Go to your workspace location (you can review it in *File->Preferences...*) and find *libraries* directory
 2. Unzip the [latest release](https://github.com/pink0D/GeekShield/releases) of GeekShield library to *workspace/libraries* directory
-3. Restart the **Arduino IDE**
+3. Unzip the [latest release](https://github.com/pink0D/M5Bluepad/releases) of M5Bluepad library to *workspace/libraries* directory
+4. Restart the **Arduino IDE**
 
 ![image](https://github.com/user-attachments/assets/7529b17c-482f-48f5-a69e-fdced2d366eb)
 ![image](https://github.com/user-attachments/assets/23dd356f-4578-444c-92bb-1841dff5a7d1)
