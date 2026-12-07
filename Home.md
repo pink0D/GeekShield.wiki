@@ -1,12 +1,33 @@
 Welcome to the GeekShield wiki!
 
-The recommened way of getting a working GeekShield:
+# GeekShield DIY
 
-1. [Making the GeekShield](https://github.com/pink0D/GeekShield/wiki/Making-the-GeekShield)
-2. [Arduino IDE configuration](https://github.com/pink0D/GeekShield/wiki/Arduino-IDE-configuration)
-3. [Uploading sketches](https://github.com/pink0D/GeekShield/wiki/Uploading-sketches)
-4. [Battery voltage check](https://github.com/pink0D/GeekShield/wiki/Battery-voltage-check)
-5. Review the [example](https://github.com/pink0D/GeekShield/blob/main/examples/GeekShieldDIY/GeekShieldDIY/GeekShieldDIY.ino)
-- [TestBluepad32](https://github.com/pink0D/GeekShield/blob/main/examples/GeekShieldDIY/TestBluepad32/TestBluepad32.ino) helps understand how to connect a gamepad
-- [Profiles](https://github.com/pink0D/GeekShield/tree/main/examples/Profiles) contain some common scenarios for using GeekShield
-6. Make your own sketches
+Features
+
+- Classic bluetooth gamepad support (Dualshock 4, DualSense, Xbox Wireless Controller and many others)
+- Direct bluetooth connection (no iOS/Android apps needed)
+- 2x Power Functions ports, maximum 1.5A at peak per channel (2x Buggy Motors can be used together)
+- 5x classic servo (3-wire) connectors *(only 1 GeekServo can be controlled when using with PF motors)*. 
+- Pluggable 2S LiPo battery
+- Battery discharge protection
+- Ready to use Arduino Library for easy programming with Arduino IDE
+
+[More info](GeekShield-DIY.md)
+
+YouTube [demo 1](https://www.youtube.com/watch?v=nqUzDYmt8Ac), [demo 2](https://www.youtube.com/watch?v=292cAnSWLGk)
+
+
+# GeekShield MK
+
+Features
+
+- Classic bluetooth gamepad support (Dualshock 4, DualSense, Xbox Wireless Controller and many others)
+- Direct bluetooth connection (no iOS/Android apps needed)
+- Advanced control for Mould King 4.0 and 6.0 power modules
+- 6x GeekServo channels with proportional control
+- Web application for easy configuration via WiFi, with no coding required
+- Ready to use Arduino Library for advanced programming with Arduino IDE
+
+[More info](GeekShield-MK.md)
+
+YouTube [demo](https://www.youtube.com/watch?v=LXuBOkmJJFU)

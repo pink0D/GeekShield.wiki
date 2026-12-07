@@ -10,7 +10,7 @@ Add [ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/installi
 4. Check your workspace directory location - this will be needed for library installation later 
 5. Save changes by clicking *OK*
 
-![image](https://github.com/user-attachments/assets/5702069b-9d3d-437f-8aee-06ee26feb425)
+![image](assets/ide/ide1.png)
 
 Next, install ESP32 and Bluepad32 boards using the Board Manager:
 
@@ -19,46 +19,51 @@ Next, install ESP32 and Bluepad32 boards using the Board Manager:
 3. Install **esp32** *by Espressif*
 4. Install **esp32_bluepad32** *by Ricardo Quesada*
 
-![image](https://github.com/user-attachments/assets/50bafbd4-81b5-4a69-9eb4-e609e0fc6d66)
+![image](assets/ide/ide2.png)
 
 # Install libraries
 
-## ESP32Servo, Adafruit NeoPixel
+## Common libraries
 
-The [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) and [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) libraries can be installed using Library Manager:
+Most libraries can be installed using Library Manager:
+- ESP32Servo
+- Adafruit NeoPixel
+- UniversalTelegramBot
+- ArduinoJson
+- M5Atomic-Motion
 
 1. Navigate to Library Manager in the left sidebar
 2. Type *ESP32Servo* in the search box
 3. Install **ESP32Servo** library
-4. Repeat same steps for **Adafruit NeoPixel** library
+4. Repeat same steps for **Adafruit NeoPixel**, **UniversalTelegramBot**, **ArduinoJson** and **M5Atomic-Motion** libraries
+5. Confirm additional dependency downloads, if asked by Arduiono IDE
 
-![image](https://github.com/user-attachments/assets/aa6dc308-e1a6-4532-9c4a-696cb389a7f1)
+![image](assets/ide/ide3.png)
 
-## GeekShield and M5Bluepad
+## Custom libraries
 
-The **GeekShield** and **M5Bluepad** libraries  need to be copied to your workspace manually:
+The **GeekShield**, **M5Bluepad** and **MouldKingino** libraries need to be copied to your workspace manually:
 
-1. Go to your workspace location (you can review it in *File->Preferences...*) and find *libraries* directory
-2. Unzip the latest release of [**GeekShield**](https://github.com/pink0D/GeekShield/releases) library to *workspace/libraries* directory
-3. Unzip the latest release of [**M5Bluepad**](https://github.com/pink0D/M5Bluepad/releases) library to *workspace/libraries* directory
-4. Restart the **Arduino IDE**
+1. Download **ZIP archives** for latest library versions from GitHub
+- https://github.com/pink0D/MouldKingino/releases
+- https://github.com/pink0D/M5Bluepad/releases
+- https://github.com/pink0D/GeekShield/releases
+2. Use *Sketch->Include Library->Add .ZIP Library* menu to add all custom libraries to your workspace
+3. (Optional) Restart the **Arduino IDE** if you don't see new library examples in next step
 
-![image](https://github.com/user-attachments/assets/7529b17c-482f-48f5-a69e-fdced2d366eb)
-![image](https://github.com/user-attachments/assets/23dd356f-4578-444c-92bb-1841dff5a7d1)
+![image](assets/ide/ide7.png)
 
 # Compile test sketch 
 
 Once you've installed boards and libraries, you can compile a test sketch to check that your Arduino IDE setup is correct.
 
-1. Open **TestBluepad32** example by navigating *File->Examples->GeekShield* (you might need to scroll down the examples menu since the list is usually very long)
+1. Open **TestBluepad32** example by navigating *File->Examples->M5Bluepad* (you might need to scroll down the examples menu since the list is usually very long)
 2. Select **ESP32 Dev Module** from *Tools->Board->* **esp32_bluepad32**  menu
 3. Press **Ctrl+R** or select *Verify/Compile* from *Sketch* menu
 
 **A successful compilation means that now Arduino IDE is ready to upload the sketch to your board**
 
-![image](https://github.com/user-attachments/assets/4e100c4b-59de-4348-8201-3af8bfcf5454)
-
-![image](https://github.com/user-attachments/assets/875e1d91-6703-4795-bdb7-b97f27785158)
-
-![image](https://github.com/user-attachments/assets/38fb8011-2643-4a6e-a25e-3db9fd97328b)
+![image](assets/ide/ide4.png)
+![image](assets/ide/ide5.png)
+![image](assets/ide/ide6.png)
 
