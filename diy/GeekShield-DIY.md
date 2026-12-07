@@ -2,7 +2,7 @@
 
 GeekShield is a LiPo powered board with direct Power Functions motors and GeekServo connection, which are controlled with a Bluetooth gamepad
 
-![image](assets/diy/geekshield_diy.jpeg)
+![image](assets/diy/geekshield_diy.jpg)
 
 # Building the GeekShield DIY
 
