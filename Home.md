@@ -12,7 +12,7 @@ Features
 - Battery discharge protection
 - Ready to use Arduino Library for easy programming with Arduino IDE
 
-[More info](GeekShield-DIY.md)
+[More info](https://github.com/pink0D/GeekShield/wiki/GeekShield-DIY)
 
 YouTube [demo 1](https://www.youtube.com/watch?v=nqUzDYmt8Ac), [demo 2](https://www.youtube.com/watch?v=292cAnSWLGk)
 
@@ -28,6 +28,6 @@ Features
 - Web application for easy configuration via WiFi, with no coding required
 - Ready to use Arduino Library for advanced programming with Arduino IDE
 
-[More info](GeekShield-MK.md)
+[More info](https://github.com/pink0D/GeekShield/wiki/GeekShield-MK)
 
 YouTube [demo](https://www.youtube.com/watch?v=LXuBOkmJJFU)
