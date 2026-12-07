@@ -11,7 +11,7 @@ Features
 - Web application for easy configuration via WiFi, with no coding required
 - Ready to use Arduino Library for advanced programming with Arduino IDE
 
-![image](assets/web14.jpg)
+![image](assets/mk/web14.jpg)
 
 # The concept
 
