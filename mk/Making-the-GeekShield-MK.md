@@ -69,5 +69,7 @@ The PCB is put inside the bottom part of the casing (which is not symmetric). So
 
 Finally, add marks for the GVS-pins with a colored pen.
 
+[![Alt text](assets/pcb/p12.jpg)](assets/pcb/pcb12.jpg)
+[![Alt text](assets/pcb/p14.jpg)](assets/pcb/pcb14.jpg)
 [![Alt text](assets/pcb/p8.jpg)](assets/pcb/pcb8.jpg)
 
